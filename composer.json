@@ -1,0 +1,8 @@
+{
+    "name": "gildo/meuparcelado",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
